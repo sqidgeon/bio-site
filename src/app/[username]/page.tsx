@@ -17,10 +17,6 @@ export async function generateMetadata({ params }: { params: Promise<{ username:
   return {
     title: `${profile.display_name || profile.username} | Bio`,
     description: profile.bio || `${profile.username}'s profile page`,
-    openGraph: {
-      title: `${profile.display_name || profile.username} | Bio`,
-      description: profile.bio || undefined,
-    },
   }
 }
 
